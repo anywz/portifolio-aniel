@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio - Aniel</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header id="header-principal">
+        <button id="btn-tema">Mudar Tema</button>
+        <button id="btn-mobile" aria-label="Abrir Menu">
+            <span id="hamburguer"></span>
+        </button>
+        
+        <nav id="menu">
+            <ul id="lista-menu">
+                <li><a href="#sobre" class="link-nav">Sobre Mim</a></li>
+                <li><a href="#formacao" class="link-nav">Formação</a></li>
+                <li><a href="#portfolio" class="link-nav">Portfólio</a></li>
+                <li><a href="#contato" class="link-nav">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="sobre">
+            <h1>Sobre Mim</h1>
+            <p>Olá! Tenho 26 anos e sou graduado em História, uma área que refinou minha capacidade de pesquisa e análise. Atualmente, foco minha energia no universo dos dados como hobbie criando planilhas e dashboards que buscam resolver problemas reais, onde aplico meu perfil analítico para resolver problemas e estruturar informações de forma inteligente.
+
+Sou apaixonado por descobertas: dos ritmos de uma música nova às mecânicas de um bom jogo, estou sempre em busca de novos padrões para decifrar. Combinando a sensibilidade das humanidades com a precisão dos dados, busco entregar soluções que sejam ao mesmo tempo lógicas e significativas.</p>
+        </section>
+
+        <section id="formacao">
+            <h1>Formação</h1>
+            <ul>
+                <li>Análise e Desenvolvimento de Sistemas - UNINTER (Em andamento)</li>
+                <li>Inglês - Nível Intermediário</li>
+                <li>Licenciatura em História - URCA (2018 - 2023)</li>
+            </ul>
+        </section>
+
+        <section id="portfolio">
+            <h1>Portfólio</h1>
+            <div class="projeto">
+                <p>Projeto Dashboard-Xbox-Vendas: <a href="https://github.com/anywz/Dashboard-Xbox-Vendas" target="_blank">Ver Repositório</a></p>
+                <p>Projeto Lion-IR: <a href="https://github.com/anywz/Lion-IR" target="_blank">Ver Repositório</a></p>
+                <p>Projeto Controle de Investimentos: <a href="https://github.com/anywz/controle-investimentos" target="_blank">Ver Repositório</a></p>
+            </div>
+        </section>
+
+        <section id="contato">
+            <h1>Contato</h1>
+            <form id="formContato">
+                <input type="text" id="nome" placeholder="Seu Nome" required>
+                <input type="email" id="email" placeholder="Seu E-mail" required>
+                <textarea id="mensagem" placeholder="Sua Mensagem" required></textarea>
+                <button type="submit">Enviar</button>
+            </form>
+            <div id="status"></div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

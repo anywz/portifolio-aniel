@@ -1,0 +1,114 @@
+/* Definição de variáveis para facilitar a manutenção das cores */
+:root {
+    --bg-color: #ffffff;
+    --text-color: #333333;
+    --menu-bg: #333333;
+}
+
+/* Configuração do Dark Mode controlada via JavaScript */
+body.dark-mode {
+    --bg-color: #121212;
+    --text-color: #f4f4f4;
+    --menu-bg: #000000;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    line-height: 1.6;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    transition: 0.3s; /* Transição suave para a troca de tema */
+}
+
+/* Estilização do cabeçalho fixo no topo */
+#header-principal {
+    background: var(--menu-bg);
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 10px 0;
+}
+
+#menu ul {
+    display: flex;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+#menu a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+}
+
+#btn-tema {
+    cursor: pointer;
+    padding: 5px 10px;
+    border-radius: 5px;
+    border: none;
+}
+
+/* Ajuste de espaçamento para as seções não ficarem escondidas pelo menu fixo */
+section {
+    padding: 100px 20px;
+    min-height: 60vh;
+    border-bottom: 1px solid #ddd;
+}
+
+/* Estilos para responsividade */
+#btn-mobile { display: none; }
+
+@media (max-width: 768px) {
+    #btn-mobile {
+        display: flex; 
+        padding: 0.5rem;
+        background: none;
+        border: none;
+        color: white;
+        cursor: pointer;
+    }
+
+    /* Desenho das barrinhas do menu hambúrguer */
+    #hamburguer {
+        display: block;
+        width: 20px;
+        border-top: 2px solid;
+    }
+
+    #hamburguer::after, #hamburguer::before {
+        content: '';
+        display: block;
+        width: 20px;
+        height: 2px;
+        background: currentColor;
+        margin-top: 5px;
+        position: relative;
+    }
+
+    #menu {
+        display: none; /* Menu escondido por padrão no celular */
+        position: absolute;
+        width: 100%;
+        top: 60px;
+        left: 0; /* Garante alinhamento à esquerda */
+        background: var(--menu-bg);
+    }
+
+    /* Classe ativada pelo JS para mostrar o menu mobile */
+    #menu.active {
+        display: block;
+    }
+
+    #menu ul {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    #menu li { padding: 15px 0; }
+}
